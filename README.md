@@ -85,9 +85,9 @@ testtask.php
 WordPress будет искать именно `ABSPATH . 'api-data.json'`.
 
 ### 3. Подключите в functions.php файл testtask.php
-
+```
 require get_template_directory() . '/testtask.php';
-
+```
 ### 4. Создайте товары WooCommerce
 
 Создайте обычные товары (simple).
