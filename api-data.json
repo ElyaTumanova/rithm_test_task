@@ -1,0 +1,61 @@
+{
+  "products": {
+    "15640": {
+      "combinations": {
+        "red_S":    {"price":1500,"stock":10,"image":"15640/red-s.jpg","available":true},
+        "red_M":    {"price":1550,"stock":5,"image":"15640/red-m.jpg","available":true},
+        "red_L":    {"price":1600,"stock":0,"image":"15640/red-l.jpg","available":false},
+
+        "green_S":  {"price":1500,"stock":4,"image":"15640/green-s.jpg","available":true},
+        "green_M":  {"price":1550,"stock":0,"image":"15640/green-m.jpg","available":false},
+        "green_L":  {"price":1600,"stock":3,"image":"15640/green-l.jpg","available":true},
+
+        "yellow_S": {"price":1500,"stock":7,"image":"15640/yellow-s.jpg","available":true},
+        "yellow_M": {"price":1550,"stock":0,"image":"15640/yellow-m.jpg","available":false},
+        "yellow_L": {"price":1600,"stock":2,"image":"15640/yellow-l.jpg","available":true}
+      },
+      "compatibility": {
+        "red":    ["S","M","L"],
+        "green":  ["S","M","L"],
+        "yellow": ["S","M","L"]
+      }
+    },
+
+    "15641": {
+      "combinations": {
+        "red_S":    {"price":2500,"stock":2,"image":"15641/red-s.jpg","available":true},
+        "red_M":    {"price":2550,"stock":0,"image":"15641/red-m.jpg","available":false},
+        "red_L":    {"price":2600,"stock":1,"image":"15641/red-l.jpg","available":true},
+
+        "green_S":  {"price":2500,"stock":0,"image":"15641/green-s.jpg","available":false},
+        "green_M":  {"price":2550,"stock":0,"image":"15641/green-m.jpg","available":false},
+        "green_L":  {"price":2600,"stock":5,"image":"15641/green-l.jpg","available":true},
+
+        "yellow_L": {"price":2650,"stock":4,"image":"15641/yellow-l.jpg","available":true}
+      },
+      "compatibility": {
+        "red":    ["S","M","L"],
+        "green":  ["L"],
+        "yellow": ["L"]
+      }
+    },
+
+    "15642": {
+      "combinations": {
+        "red_M":    {"price":5500,"stock":3,"image":"15642/red-m.jpg","available":true},
+        "red_L":    {"price":5600,"stock":0,"image":"15642/red-l.jpg","available":false},
+
+        "green_S":  {"price":5400,"stock":10,"image":"15642/green-s.jpg","available":true},
+        "green_M":  {"price":5500,"stock":8,"image":"15642/green-m.jpg","available":true},
+        "green_L":  {"price":5600,"stock":0,"image":"15642/green-l.jpg","available":false},
+
+        "yellow_S": {"price":5400,"stock":0,"image":"15642/yellow-s.jpg","available":false}
+      },
+      "compatibility": {
+        "red":    ["M","L"],
+        "green":  ["S","M","L"],
+        "yellow": ["S"]
+      }
+    }
+  }
+}
