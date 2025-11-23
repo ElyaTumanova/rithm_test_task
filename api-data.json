@@ -4,15 +4,15 @@
       "combinations": {
         "red_S":    {"price":1500,"stock":10,"image":"15640/red-s.jpg","available":true},
         "red_M":    {"price":1550,"stock":5,"image":"15640/red-m.jpg","available":true},
-        "red_L":    {"price":1600,"stock":0,"image":"15640/red-l.jpg","available":false},
+        "red_L":    {"price":1700,"stock":0,"image":"15640/red-l.jpg","available":false},
 
         "green_S":  {"price":1500,"stock":4,"image":"15640/green-s.jpg","available":true},
         "green_M":  {"price":1550,"stock":0,"image":"15640/green-m.jpg","available":false},
-        "green_L":  {"price":1600,"stock":3,"image":"15640/green-l.jpg","available":true},
+        "green_L":  {"price":1700,"stock":3,"image":"15640/green-l.jpg","available":true},
 
         "yellow_S": {"price":1500,"stock":7,"image":"15640/yellow-s.jpg","available":true},
         "yellow_M": {"price":1550,"stock":0,"image":"15640/yellow-m.jpg","available":false},
-        "yellow_L": {"price":1600,"stock":2,"image":"15640/yellow-l.jpg","available":true}
+        "yellow_L": {"price":1700,"stock":2,"image":"15640/yellow-l.jpg","available":true}
       },
       "compatibility": {
         "red":    ["S","M","L"],
