@@ -235,50 +235,6 @@ add_action('wp_ajax_wc_sync_daily_status', function () {
 });
 
 
-/**
- * Просмотр всех WP-Cron событий через браузер (только админ).
- * URL:
- * /wp-admin/admin-ajax.php?action=debug_list_cron
- */
-add_action('wp_ajax_debug_list_cron', function () {
-  if (!current_user_can('manage_options')) {
-    wp_send_json_error(['error' => 'forbidden'], 403);
-  }
-
-  $cron = _get_cron_array(); // внутренний массив расписания
-  if (!is_array($cron)) $cron = [];
-
-  $events = [];
-  foreach ($cron as $timestamp => $hooks) {
-    if (!is_array($hooks)) continue;
-
-    foreach ($hooks as $hook => $instances) {
-      if (!is_array($instances)) continue;
-
-      foreach ($instances as $sig => $data) {
-        $events[] = [
-          'hook' => $hook,
-          'timestamp' => (int)$timestamp,
-          'next_run_local' => wp_date('Y-m-d H:i:s', (int)$timestamp),
-          'next_run_relative' => human_time_diff(time(), (int)$timestamp) . ' from now',
-          'recurrence' => $data['schedule'] ?? '(single)',
-          'args' => $data['args'] ?? [],
-        ];
-      }
-    }
-  }
-
-  // сортируем по времени ближайшего запуска
-      usort($events, function ($a, $b) {
-      if ($a['timestamp'] == $b['timestamp']) return 0;
-      return ($a['timestamp'] < $b['timestamp']) ? -1 : 1;
-    });
-
-  wp_send_json_success([
-    'count' => count($events),
-    'events' => $events,
-  ]);
-});
 //добавить кнопку “запланировать сейчас”
 add_action('wp_ajax_wc_sync_daily_schedule_now', function () {
   if (!current_user_can('manage_options')) {
